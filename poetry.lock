@@ -1279,5 +1279,5 @@ watchdog = ["watchdog (>=2.3)"]
 
 [metadata]
 lock-version = "2.0"
-python-versions = "~3.12"
-content-hash = "705cf29cbb592565dcd798623e1c2e964db8089bd24f1ad7c3f99875e1ad1b1f"
+python-versions = "~3.15.0"
+content-hash = "3b628018690f00cc307fcd8559870edf37f42632bb0a8cecb85ef3e8e30d5ef7"
